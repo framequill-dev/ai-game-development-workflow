@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 游戏制作工作流"
+  short_description: "从 Fable 5.2 与 Unreal MCP 接入到游戏原型、资产导入和可玩构建"
+  default_prompt: "用 $ai-game-development-workflow 帮我选工具，把游戏想法拆成能试玩、能验收的第一个版本。"
